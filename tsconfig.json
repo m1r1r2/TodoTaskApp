@@ -1,5 +1,5 @@
 {
   "extends": "@react-native/typescript-config",
-  "include": ["**/*.ts", "**/*.tsx"],
+  "include": ["**/*.ts", "**/*.tsx", "src/component/ToDoListScreen.js", "src/context/TodoContext.js", "App.js", "src/component/ShowToDoItem.js", "src/component/AddToDo.js", "src/auth/LocalAuth.js"],
   "exclude": ["**/node_modules", "**/Pods"]
 }
