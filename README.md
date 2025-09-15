@@ -45,7 +45,7 @@ Welcome to the initial release of **TodoTaskApp**! This app is a secure TODO lis
 
 ### How to Get the App Running
 
-**Step 1: Clone the Repository**
+**Step 1 : Clone the Repository **
 ```bash
 git clone https://github.com/m1r1r2/TodoTaskApp/
 cd TodoTaskApp
