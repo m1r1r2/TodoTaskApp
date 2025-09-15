@@ -1,60 +1,81 @@
-GitHub Repository: https://github.com/m1r1r2/TodoTaskApp/
+# TodoTaskApp - Release Notes
 
+**Repository:** [TodoTaskApp GitHub](https://github.com/m1r1r2/TodoTaskApp/)
 
-What you need before starting:
+## Version 1.0.0 - 2025-09-15
 
-Your Computer Must Have:
-Node.js (version 16 or newer) - Download here
-Git - Download here
-Code editor like VS Code - Download here
-For iPhone Development:
-Xcode from Mac App Store
-CocoaPods - Install with: sudo gem install cocoapods
-For Android Development:
-Android Studio - Download here
-Works on Windows, Mac, or Linux
-Your Phone Must Have:
-iPhone: Face ID or Touch ID enabled
-Android: Fingerprint or face unlock setup
-If you don't have these, you can use your phone's password/PIN
-How to get the app running:
-Step 1: Get the app code from GitHub
-Open your computer's Terminal or Command Prompt and type:
+### Overview
+Welcome to the initial release of **TodoTaskApp**! This app is a secure TODO list application built with React Native, featuring cross-platform support for iOS and Android.
 
-# Download the app code
+### Key Features
+- **Biometric Authentication**  
+  Protect your TODOs using Face ID, Touch ID, or Android biometrics.
+
+- **Full Task Management**  
+  Add, update, and delete tasks easily.
+
+- **Cross-Platform Support**  
+  Works seamlessly on iOS and Android devices.
+
+- **Easy Setup**  
+  Step-by-step instructions for installing dependencies, configuring iOS (Info.plist & CocoaPods) and Android (Not required Permission), and running the app locally.
+
+- **Security**  
+  Ensures user’s TODO items are protected via device biometric authentication.
+
+### Setup Requirements
+
+**Your Computer Must Have:**
+- Node.js (v16 or newer)  
+- Git  
+- Code editor like VS Code  
+
+**For iPhone Development:**
+- Xcode from Mac App Store  
+- CocoaPods (`sudo gem install cocoapods`)  
+
+**For Android Development:**
+- Android Studio  
+- Works on Windows, Mac, or Linux  
+
+**Your Phone Must Have:**
+- iPhone: Face ID or Touch ID enabled  
+- Android: Fingerprint or face unlock setup  
+- If unavailable, phone’s password/PIN can be used
+
+### How to Get the App Running
+
+**Step 1: Clone the Repository**
+```bash
 git clone https://github.com/m1r1r2/TodoTaskApp/
-# Go into the app folder
-cd SecureTodoApp
-Step 2: Install everything the app needs
-Still in Terminal/Command Prompt, type these one by one:
+cd TodoTaskApp
 
-# Install all the app components
+**Step 2: Install Dependencies**
 npm install
-
-# Install special Expo modules
 npx install-expo-modules@latest
-
-# Install the security/authentication module
 npx expo install expo-local-authentication
-This might take 5-10 minutes to download everything
 
-Step 3: Setup for your phone type
-If you have an iPhone:
-bash
-# Go to iOS folder
+**Step 3: Setup for Your Device**
 cd ios
-
-# Install iOS-specific components
 pod install
-
-# Go back to main folder
 cd ..
-Then open the file ios/TodoTaskApp/Info.plist and add this text:
+
+Add to ios/TodoTaskApp/Info.plist:
+
 <key>NSFaceIDUsageDescription</key>
 <string>Use Face ID to unlock your TODOs</string>
 
-Step 4: Start the app development server
-In Terminal/Command Prompt:
-
-# Start the app server (keep this running)
+**Step 4: Start the App**
 npx react-native start
+
+**Testing Notes**
+
+iOS: Requires Xcode + CocoaPods. Development build can run on your device using free Apple ID.
+
+Android: Debug APK can be installed directly on the device; Android Studio recommended.
+
+**Notes**
+
+Initial release of TodoTaskApp.
+
+Secure biometric authentication ensures user’s TODO items are protected.
